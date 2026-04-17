@@ -1,0 +1,52 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Backend runtime/build artifacts
+legal_ai_backend/.venv/
+legal_ai_backend/.pytest_cache/
+
+# Flutter / Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub/
+**/.pub-cache/
+**/build/
+legal_chatbot/android/.gradle/
+legal_chatbot/android/app/debug/
+legal_chatbot/android/app/profile/
+legal_chatbot/android/app/release/
+
+# Generated platform files (optional local)
+legal_chatbot/ios/Flutter/Flutter.podspec
+
